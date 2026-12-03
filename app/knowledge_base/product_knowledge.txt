@@ -1,0 +1,99 @@
+AI Career Companion – Product Knowledge Base
+
+1. Product Overview
+
+AI Career Companion is an AI-powered platform designed to help students prepare for internships and manage their career journey.
+
+It provides resume management, internship matching, skill gap analysis, cover letter generation, interview preparation, application tracking, and an AI-powered career assistant.
+
+2. How the Product Works
+
+1. Students register and log in.
+2. Students create and manage their profiles.
+3. Students upload their resumes.
+4. The system extracts relevant information from resumes.
+5. The system matches candidates with suitable internships.
+6. Students receive skill gap recommendations.
+7. Students can generate personalized cover letters.
+8. Students can prepare for interviews.
+9. Students can track applications and interact with the career assistant.
+
+3. The Nine Product Modules
+
+Module 1: Student Profile and Resume Management
+
+Allows students to manage their personal information, educational details, and uploaded resumes.
+
+Module 2: Resume Parsing and Skill Extraction
+
+Extracts information such as name, email, phone number, technical skills, education, projects, and work experience from uploaded resumes.
+
+Module 3: Internship Knowledge Base and RAG Indexing
+
+Stores internship information and prepares it for retrieval using embeddings and a vector database.
+
+Module 4: Job-Resume Matching and Compatibility Scoring Agent
+
+Compares candidate resume information with internship requirements and retrieves relevant internship opportunities with matching scores.
+
+Module 5: Skill Gap Analysis and Recommendation Agent
+
+Identifies skills that a candidate may be missing for a selected internship and provides recommendations to improve those skills.
+
+Module 6: Resume and Cover Letter Customization Agent
+
+Uses candidate resume information and selected internship details to generate personalized cover letters and support resume customization.
+
+Module 7: Interview Preparation and Question Generation Agent
+
+Helps candidates prepare for interviews by generating relevant questions and supporting interview practice.
+
+Module 8: Application Tracking and Management Module
+
+Helps students manage and track their internship applications and application statuses.
+
+Module 9: Conversational Career Assistant
+
+Provides an AI-powered conversational assistant to answer career-related and product-related questions.
+
+4. Resume Upload Process
+
+1. Log in to the application.
+2. Open the resume upload section.
+3. Upload a PDF or DOCX resume.
+4. The system extracts candidate information.
+5. The extracted information can be used for internship matching and other features.
+
+5. Internship Matching Process
+
+1. Candidate resume information is extracted.
+2. Candidate and internship information are converted into embeddings.
+3. The system compares semantic similarity.
+4. Relevant internships are retrieved.
+5. Matching results are returned to the user.
+
+6. Cover Letter Generation Process
+
+1. View available internships.
+2. Select an internship.
+3. Fetch its title, company, skills, responsibilities, and requirements.
+4. Extract relevant candidate information from the resume.
+5. Generate a personalized cover letter using an LLM.
+6. Save the generated cover letter in the database.
+
+7. Interview Preparation
+
+The interview preparation module is designed to generate relevant interview questions and help candidates practice. The chatbot must not claim that this feature is currently available unless it is implemented in the application.
+
+8. Application Tracking
+
+Students can manage their internship applications and view their application statuses.
+
+9. Product Assistant Guidelines
+
+- Answer questions using information available in this knowledge base.
+- Explain product workflows in simple language.
+- Understand follow-up questions using conversation history.
+- Do not invent features or functionalities.
+- Do not claim planned features are implemented.
+- If information is unavailable, respond: "I don't have this information in the product knowledge base."

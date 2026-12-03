@@ -1,0 +1,633 @@
+[
+    {
+        "id": 1,
+        "title": "Python Backend Developer Intern",
+        "company": "Tech Solutions",
+        "stipend": 20000,
+        "description": "Develop REST APIs using Python and FastAPI. Work with PostgreSQL databases.",
+        "responsibilities": [
+            "Develop REST APIs using Python and FastAPI",
+            "Work with PostgreSQL databases",
+            "Test and debug backend features"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Knowledge of Python, FastAPI, and SQL"
+        ],
+        "required_skills": [
+            "Python",
+            "FastAPI",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "PostgreSQL",
+            "Git"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "Work From Home",
+        "duration": "3 Months"
+    },
+    {
+        "id": 2,
+        "title": "Data Analyst Intern",
+        "company": "Data Insights",
+        "stipend": 15000,
+        "description": "Analyze data, create dashboards and generate business insights.",
+        "responsibilities": [
+            "Analyze datasets using SQL and Python",
+            "Create interactive dashboards using Power BI",
+            "Generate business insights from data"
+        ],
+        "requirements": [
+            "BCA, BSc, or BCom",
+            "Fresher candidates can apply",
+            "Knowledge of SQL, Excel, and Python"
+        ],
+        "required_skills": [
+            "SQL",
+            "Excel",
+            "Python"
+        ],
+        "preferred_skills": [
+            "Power BI",
+            "Pandas"
+        ],
+        "education": "BCA, BSc, BCom",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "Hybrid",
+        "duration": "6 Months"
+    },
+    {
+        "id": 3,
+        "title": "Machine Learning Intern",
+        "company": "AI Labs",
+        "stipend": 30000,
+        "description": "Build machine learning models and work on NLP applications.",
+        "responsibilities": [
+            "Build and train machine learning models",
+            "Work on NLP applications",
+            "Evaluate model performance"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Basic machine learning knowledge",
+            "Knowledge of Python and NLP"
+        ],
+        "required_skills": [
+            "Python",
+            "Machine Learning",
+            "NLP"
+        ],
+        "preferred_skills": [
+            "Scikit-learn",
+            "TensorFlow"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Basic ML knowledge",
+        "location": "Bangalore",
+        "work_mode": "On-site",
+        "duration": "3 Months"
+    },
+    {
+        "id": 4,
+        "title": "Generative AI Intern",
+        "company": "Future AI",
+        "stipend": 20000,
+        "description": "Build LLM applications, RAG pipelines and AI assistants.",
+        "responsibilities": [
+            "Build LLM-based applications",
+            "Develop RAG pipelines",
+            "Create AI assistant features"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Knowledge of Python, LLM, and RAG"
+        ],
+        "required_skills": [
+            "Python",
+            "LLM",
+            "RAG"
+        ],
+        "preferred_skills": [
+            "LangChain",
+            "FAISS",
+            "Embeddings"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "Work From Home",
+        "duration": "4 Months"
+    },
+    {
+        "id": 5,
+        "title": "Frontend Developer Intern",
+        "company": "Web Creators",
+        "stipend": 30000,
+        "description": "Build responsive web applications using React and JavaScript.",
+        "responsibilities": [
+            "Develop responsive web applications",
+            "Build user interfaces using React",
+            "Test and debug frontend components"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Knowledge of HTML, CSS, and JavaScript"
+        ],
+        "required_skills": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "React",
+            "Git"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "Hybrid",
+        "duration": "3 Months"
+    },
+    {
+        "id": 6,
+        "title": "Python Developer Intern",
+        "company": "CodeTech",
+        "stipend": 20000,
+        "description": "Develop Python applications and REST APIs.",
+        "responsibilities": [
+            "Develop Python applications",
+            "Build REST APIs using Django",
+            "Work with SQL databases"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Knowledge of Python, Django, and SQL"
+        ],
+        "required_skills": [
+            "Python",
+            "Django",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "FastAPI",
+            "Git"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "WFH",
+        "duration": "3 months"
+    },
+    {
+        "id": 7,
+        "title": "Business Analyst Intern",
+        "company": "Business Insights",
+        "stipend": 15000,
+        "description": "Analyze business data and prepare reports.",
+        "responsibilities": [
+            "Analyze business data",
+            "Prepare analytical reports",
+            "Communicate business insights to stakeholders"
+        ],
+        "requirements": [
+            "BBA, BCA, or BCom",
+            "Fresher candidates can apply",
+            "Knowledge of Excel, SQL, and communication"
+        ],
+        "required_skills": [
+            "Excel",
+            "SQL",
+            "Communication"
+        ],
+        "preferred_skills": [
+            "Power BI",
+            "Tableau"
+        ],
+        "education": "BBA, BCA, BCom",
+        "experience": "Fresher",
+        "location": "Delhi",
+        "work_mode": "Hybrid",
+        "duration": "6 months"
+    },
+    {
+        "id": 8,
+        "title": "Data Science Intern",
+        "company": "DataWorks",
+        "stipend": 20000,
+        "description": "Work on data analysis and machine learning projects.",
+        "responsibilities": [
+            "Analyze datasets using Python and Pandas",
+            "Perform data cleaning and preprocessing",
+            "Build machine learning models"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Basic Python knowledge",
+            "Knowledge of Python, Pandas, and NumPy"
+        ],
+        "required_skills": [
+            "Python",
+            "Pandas",
+            "NumPy"
+        ],
+        "preferred_skills": [
+            "Machine Learning",
+            "Scikit-learn"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Basic Python",
+        "location": "Remote",
+        "work_mode": "WFH",
+        "duration": "4 months"
+    },
+    {
+        "id": 9,
+        "title": "Java Developer Intern",
+        "company": "Software Hub",
+        "stipend": 22000,
+        "description": "Build backend applications using Java.",
+        "responsibilities": [
+            "Develop backend applications using Java",
+            "Write object-oriented programming code",
+            "Work with SQL databases"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Knowledge of Java, OOP, and SQL"
+        ],
+        "required_skills": [
+            "Java",
+            "OOP",
+            "SQL"
+        ],
+        "preferred_skills": [
+            "Spring Boot",
+            "Git"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Pune",
+        "work_mode": "Onsite",
+        "duration": "3 months"
+    },
+    {
+        "id": 10,
+        "title": "Python AI Intern",
+        "company": "Smart AI",
+        "stipend": 20000,
+        "description": "Develop AI applications using Python and machine learning.",
+        "responsibilities": [
+            "Develop AI applications using Python",
+            "Build and test machine learning models",
+            "Work on NLP-based AI features"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Basic machine learning knowledge",
+            "Knowledge of Python, AI, and machine learning"
+        ],
+        "required_skills": [
+            "Python",
+            "Machine Learning",
+            "AI"
+        ],
+        "preferred_skills": [
+            "NLP",
+            "TensorFlow"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Basic ML",
+        "location": "Remote",
+        "work_mode": "WFH",
+        "duration": "3 months"
+    },
+    {
+        "id": 11,
+        "title": "Full Stack Developer Intern",
+        "company": "NextGen Technologies",
+        "stipend": 25000,
+        "description": "Build full stack web applications using React, Python, and databases.",
+        "responsibilities": [
+            "Develop frontend components using React",
+            "Build backend APIs using Python",
+            "Integrate frontend with backend services"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Knowledge of React, Python, and SQL"
+        ],
+        "required_skills": [
+            "React",
+            "Python",
+            "JavaScript"
+        ],
+        "preferred_skills": [
+            "FastAPI",
+            "PostgreSQL",
+            "Git"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "WFH",
+        "duration": "6 Months"
+    },
+    {
+        "id": 12,
+        "title": "Cybersecurity Intern",
+        "company": "SecureNet Solutions",
+        "stipend": 18000,
+        "description": "Assist with security testing, vulnerability assessment, and network security.",
+        "responsibilities": [
+            "Perform basic vulnerability assessments",
+            "Monitor network security",
+            "Prepare security reports"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Basic networking knowledge",
+            "Interest in cybersecurity"
+        ],
+        "required_skills": [
+            "Networking",
+            "Linux",
+            "Cybersecurity"
+        ],
+        "preferred_skills": [
+            "Python",
+            "Ethical Hacking",
+            "Wireshark"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Delhi",
+        "work_mode": "Hybrid",
+        "duration": "3 Months"
+    },
+    {
+        "id": 13,
+        "title": "Cloud Computing Intern",
+        "company": "CloudBridge Technologies",
+        "stipend": 22000,
+        "description": "Learn cloud infrastructure, deployment, and cloud-based application development.",
+        "responsibilities": [
+            "Assist with cloud deployment",
+            "Monitor cloud resources",
+            "Work with cloud infrastructure"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Basic programming knowledge",
+            "Understanding of cloud computing concepts"
+        ],
+        "required_skills": [
+            "Cloud Computing",
+            "Linux",
+            "Networking"
+        ],
+        "preferred_skills": [
+            "AWS",
+            "Azure",
+            "Docker"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Bangalore",
+        "work_mode": "On-site",
+        "duration": "6 Months"
+    },
+    {
+        "id": 14,
+        "title": "UI/UX Design Intern",
+        "company": "Creative Pixels",
+        "stipend": 15000,
+        "description": "Design user-friendly interfaces and improve digital product experiences.",
+        "responsibilities": [
+            "Create wireframes and prototypes",
+            "Design application interfaces",
+            "Conduct basic usability research"
+        ],
+        "requirements": [
+            "BCA, BDes, or equivalent",
+            "Creative thinking",
+            "Basic design knowledge"
+        ],
+        "required_skills": [
+            "UI Design",
+            "UX Design",
+            "Figma"
+        ],
+        "preferred_skills": [
+            "Prototyping",
+            "Wireframing",
+            "Adobe XD"
+        ],
+        "education": "BCA, BDes, or equivalent",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "WFH",
+        "duration": "3 Months"
+    },
+    {
+        "id": 15,
+        "title": "Database Developer Intern",
+        "company": "DataCore Systems",
+        "stipend": 20000,
+        "description": "Work with relational databases, SQL queries, and database optimization.",
+        "responsibilities": [
+            "Write and optimize SQL queries",
+            "Design database tables",
+            "Assist with database maintenance"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Knowledge of SQL and database concepts"
+        ],
+        "required_skills": [
+            "SQL",
+            "Database Management",
+            "DBMS"
+        ],
+        "preferred_skills": [
+            "PostgreSQL",
+            "MySQL",
+            "Python"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Pune",
+        "work_mode": "Hybrid",
+        "duration": "4 Months"
+    },
+    {
+        "id": 16,
+        "title": "NLP Engineer Intern",
+        "company": "Language AI Labs",
+        "stipend": 28000,
+        "description": "Develop natural language processing solutions and experiment with language models.",
+        "responsibilities": [
+            "Build NLP processing pipelines",
+            "Work with text classification tasks",
+            "Experiment with language models"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Basic Python knowledge",
+            "Understanding of machine learning"
+        ],
+        "required_skills": [
+            "Python",
+            "NLP",
+            "Machine Learning"
+        ],
+        "preferred_skills": [
+            "Transformers",
+            "LLM",
+            "NLTK"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Basic ML knowledge",
+        "location": "Remote",
+        "work_mode": "WFH",
+        "duration": "6 Months"
+    },
+    {
+        "id": 17,
+        "title": "Mobile App Developer Intern",
+        "company": "AppCraft Technologies",
+        "stipend": 20000,
+        "description": "Develop and test mobile applications with modern development tools.",
+        "responsibilities": [
+            "Develop mobile application screens",
+            "Integrate application APIs",
+            "Test and debug mobile features"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Basic programming knowledge"
+        ],
+        "required_skills": [
+            "Java",
+            "Kotlin",
+            "Mobile Development"
+        ],
+        "preferred_skills": [
+            "Flutter",
+            "Firebase",
+            "REST API"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Hyderabad",
+        "work_mode": "On-site",
+        "duration": "3 Months"
+    },
+    {
+        "id": 18,
+        "title": "Software Testing Intern",
+        "company": "QualityFirst Solutions",
+        "stipend": 16000,
+        "description": "Test software applications, identify bugs, and improve product quality.",
+        "responsibilities": [
+            "Perform manual software testing",
+            "Prepare test cases",
+            "Report and track software bugs"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Fresher candidates can apply",
+            "Basic software testing knowledge"
+        ],
+        "required_skills": [
+            "Software Testing",
+            "Manual Testing",
+            "Test Cases"
+        ],
+        "preferred_skills": [
+            "Selenium",
+            "Python",
+            "JIRA"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "Hybrid",
+        "duration": "3 Months"
+    },
+    {
+        "id": 19,
+        "title": "DevOps Engineer Intern",
+        "company": "DeployTech",
+        "stipend": 25000,
+        "description": "Assist with automation, deployment pipelines, and infrastructure management.",
+        "responsibilities": [
+            "Assist in CI/CD pipeline development",
+            "Work with deployment automation",
+            "Monitor application infrastructure"
+        ],
+        "requirements": [
+            "BCA, BSc, or BTech",
+            "Basic Linux knowledge",
+            "Understanding of programming fundamentals"
+        ],
+        "required_skills": [
+            "Linux",
+            "Git",
+            "DevOps"
+        ],
+        "preferred_skills": [
+            "Docker",
+            "Jenkins",
+            "AWS"
+        ],
+        "education": "BCA, BSc, BTech",
+        "experience": "Fresher",
+        "location": "Bangalore",
+        "work_mode": "Hybrid",
+        "duration": "6 Months"
+    },
+    {
+        "id": 20,
+        "title": "Business Intelligence Intern",
+        "company": "Insight Analytics",
+        "stipend": 18000,
+        "description": "Create business intelligence reports and interactive data visualizations.",
+        "responsibilities": [
+            "Prepare business intelligence reports",
+            "Create interactive dashboards",
+            "Analyze business performance metrics"
+        ],
+        "requirements": [
+            "BCA, BBA, BCom, or BSc",
+            "Fresher candidates can apply",
+            "Knowledge of Excel and SQL"
+        ],
+        "required_skills": [
+            "Excel",
+            "SQL",
+            "Data Visualization"
+        ],
+        "preferred_skills": [
+            "Power BI",
+            "Tableau",
+            "Python"
+        ],
+        "education": "BCA, BBA, BCom, BSc",
+        "experience": "Fresher",
+        "location": "Remote",
+        "work_mode": "WFH",
+        "duration": "4 Months"
+    }
+]
