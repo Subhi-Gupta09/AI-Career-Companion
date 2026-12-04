@@ -9,11 +9,15 @@ venv/
 env/
 
 # Python cache
+# Python
+venv/
+.venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 
 # Node.js
+# Node.js / React
 node_modules/
 dist/
 .vite/
@@ -35,3 +39,22 @@ Thumbs.db
 
 # Duplicate project folder
 frontend - Copy/
+# IDE and editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Uploaded personal files
+uploads/
+*.pdf
+*.docx
+
+# Database backups
+*.sql
+*.dump
+
+# OS files
+.DS_Store
+Thumbs.db
